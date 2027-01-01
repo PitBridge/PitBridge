@@ -65,6 +65,10 @@ If it is only a question or an idea, an issue is fine for that too.
 
 ## Pictures
 
+| ![MSFS, the Cockpit view of the Cabri G2](images/flight-cabri.png) |
+|---|
+| MSFS, the Cabri G2 (view Cockpit) |
+
 | ![MSFS, the G1000 in the Cessna 172](images/flight-g1000.png) | ![MSFS, the autopilot panel of the King Air](images/flight-kingair.png) |
 |---|---|
 | MSFS, the G1000 in the Cessna 172 | MSFS, the autopilot panel of the King Air |
