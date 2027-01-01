@@ -1,0 +1,15 @@
+name: It works, a question or an idea
+description: Tell what you have tested, ask something or suggest a change
+labels: [feedback]
+body:
+  - type: input
+    id: setup
+    attributes:
+      label: Version, game, aircraft and device
+      placeholder: v0.27 exe, MSFS 2020, Cessna 152, Android tablet with Chrome
+  - type: textarea
+    id: text
+    attributes:
+      label: What would you like to say?
+    validations:
+      required: true

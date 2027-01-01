@@ -1,0 +1,67 @@
+name: Something is wrong
+description: Report a problem with PitBridge Flight
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone on the internet can read your report. Look through logs and pictures for names and addresses before you add them.
+  - type: input
+    id: version
+    attributes:
+      label: Version, and exe or manual
+      description: The version is in the top row of the dashboard and in the menu of the icon next to the clock.
+      placeholder: v0.27, exe
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - MSFS 2024
+        - MSFS 2020
+        - DCS World
+        - None, it happens without a game
+    validations:
+      required: true
+  - type: input
+    id: aircraft
+    attributes:
+      label: Aircraft
+      description: The name at the top left of the dashboard. Say if it is an add-on.
+      placeholder: Cessna 172 Skyhawk G1000
+  - type: input
+    id: device
+    attributes:
+      label: Device and web browser
+      description: The screen where you see the problem.
+      placeholder: iPad, iPadOS 18, Safari from the home screen
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what should have happened?
+      description: For a wrong value, write what the cockpit shows and what PitBridge Flight shows. A picture of both is best.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      description: What you did just before, and if it happens every time.
+  - type: textarea
+    id: log
+    attributes:
+      label: The log
+      description: |
+        Click the icon next to the clock and choose Show the log. Drag the file `bridge.log` here, or paste the lines from the time of the problem.
+        **Look through it first.** It has the network addresses and web browsers of your devices, the aircraft you flew and the buttons you pressed. Folder paths in it can show your Windows user name. Replace what you do not want others to see.
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Before you send
+      options:
+        - label: I have looked through the log and the pictures for things that I do not want others to see.
+          required: true
