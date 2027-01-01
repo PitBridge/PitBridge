@@ -31,7 +31,7 @@ If Windows asks about network access, allow **private networks** only.
 
 On an iPad, choose **Share** and then **Add to Home Screen** to get full screen. Do this before you allow the buttons, because Safari and the home screen app are paired separately. Turn off Auto-Lock while you play: Settings, Display & Brightness, Auto-Lock, Never.
 
-To use the buttons on the tablet, click the icon next to the clock and choose **Allow buttons**. DCS World has no buttons.
+To use the buttons on the tablet, click the icon next to the clock and choose **Allow buttons**. The next tablet or phone can also be allowed on one that already is: press **Allow** in the row that appears at the top. DCS World has no buttons.
 
 ## Try it without a game
 
