@@ -51,7 +51,7 @@ Fly as you normally do. These things have been tried the least, so reports about
 
 Each [release](../../releases) also says what is new and what to look at in that version.
 
-**Do not use it for real flying.** It is made for games only.
+It is made for games only.
 
 ## Report
 
